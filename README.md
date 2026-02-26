@@ -1,4 +1,4 @@
-# Getting Started with Create React App
+# Serverless Expense Tracker using AWS
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
